@@ -8,6 +8,7 @@ from utils.supabase_client import supabase
 from scrapers.unep import scrape as scrape_unep
 from scrapers.globalgiving import scrape as scrape_globalgiving
 from scrapers.climateworks import scrape as scrape_climateworks
+from scrapers.grantsgov import scrape as scrape_grantsgov
 
 logging.basicConfig(
     level=logging.INFO,
@@ -23,6 +24,7 @@ def main() -> int:
         ("UNEP", scrape_unep),
         ("GlobalGiving", scrape_globalgiving),
         ("Climateworks", scrape_climateworks),
+        ("Grants.gov", scrape_grantsgov),
     ]
 
     for name, scrape_fn in engines:
