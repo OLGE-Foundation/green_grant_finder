@@ -1,6 +1,15 @@
+import { createHash } from "node:crypto";
 import { NextResponse } from "next/server";
 import { mapSubmitGrantToRow, submitGrantSchema } from "@/lib/validation/submit-grant";
 import { createAdminClient } from "@/lib/supabase/admin";
+
+// Matches the scraper's fingerprint (sha256 of "title|provider|url", trimmed +
+// lowercased) so a submission that duplicates a scraped grant — or a repeat
+// submission — is rejected by the unique index instead of creating a duplicate.
+function grantFingerprint(title: string, provider: string, url: string): string {
+  const raw = `${title.trim().toLowerCase()}|${provider.trim().toLowerCase()}|${url.trim().toLowerCase()}`;
+  return createHash("sha256").update(raw).digest("hex");
+}
 
 export async function POST(request: Request) {
   let body: unknown;
@@ -24,14 +33,22 @@ export async function POST(request: Request) {
   try {
     const supabase = createAdminClient();
     const row = mapSubmitGrantToRow(parsed.data);
+    const fingerprint = grantFingerprint(row.title, row.provider, row.url);
 
     const { data, error } = await supabase
       .from("grants")
-      .insert(row)
+      .insert({ ...row, fingerprint })
       .select("id")
       .single();
 
     if (error) {
+      // 23505 = unique_violation on the fingerprint index: this grant already exists.
+      if (error.code === "23505") {
+        return NextResponse.json(
+          { error: "This grant looks like it has already been submitted." },
+          { status: 409 },
+        );
+      }
       console.error("[api/grants/submit] insert error:", error);
       return NextResponse.json(
         { error: "Failed to submit grant" },
