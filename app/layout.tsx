@@ -1,8 +1,9 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import { AppHeader } from "@/components/AppHeader";
 import { AuthModal } from "@/components/auth/AuthModal";
 import { AuthProvider } from "@/components/auth/AuthProvider";
+import { siteUrl } from "@/lib/site";
 import "./globals.css";
 
 const geistSans = Geist({
@@ -15,9 +16,42 @@ const geistMono = Geist_Mono({
   subsets: ["latin"],
 });
 
+const DESCRIPTION =
+  "Find approved green funding opportunities by sector, region, and eligibility.";
+
 export const metadata: Metadata = {
-  title: "Green Grant Finder",
-  description: "Find approved green funding opportunities by sector, region, and eligibility.",
+  metadataBase: new URL(siteUrl()),
+  title: {
+    default: "Green Grant Finder",
+    template: "%s · Green Grant Finder",
+  },
+  description: DESCRIPTION,
+  applicationName: "Green Grant Finder",
+  keywords: [
+    "green grants",
+    "climate funding",
+    "environmental grants",
+    "clean energy grants",
+    "sustainability funding",
+    "NGO grants",
+  ],
+  alternates: { canonical: "/" },
+  openGraph: {
+    type: "website",
+    siteName: "Green Grant Finder",
+    title: "Green Grant Finder",
+    description: DESCRIPTION,
+    url: "/",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Green Grant Finder",
+    description: DESCRIPTION,
+  },
+};
+
+export const viewport: Viewport = {
+  themeColor: "#059669",
 };
 
 export default function RootLayout({
