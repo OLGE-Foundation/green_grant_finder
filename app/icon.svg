@@ -1,0 +1,15 @@
+<svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="ggf-bg" x1="0" y1="0" x2="32" y2="32" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#34D399" />
+      <stop offset="1" stop-color="#059669" />
+    </linearGradient>
+  </defs>
+  <rect width="32" height="32" rx="7.5" fill="url(#ggf-bg)" />
+  <!-- stem -->
+  <path d="M16 25.5V16.5" stroke="#ffffff" stroke-width="2.3" stroke-linecap="round" />
+  <!-- right leaf -->
+  <path d="M16 18C16 12 19 8.6 24 8C23.4 13.2 21 17 16 18Z" fill="#ffffff" />
+  <!-- left leaf -->
+  <path d="M16 18C16 12 13 8.6 8 8C8.6 13.2 11 17 16 18Z" fill="#ffffff" fill-opacity="0.9" />
+</svg>
