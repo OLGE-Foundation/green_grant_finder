@@ -11,6 +11,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: "/submit", priority: 0.7 },
     { path: "/login", priority: 0.4 },
     { path: "/signup", priority: 0.4 },
+    { path: "/privacy", priority: 0.3 },
+    { path: "/terms", priority: 0.3 },
   ];
 
   return routes.map(({ path, priority }) => ({
