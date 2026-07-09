@@ -1,5 +1,6 @@
 import { createAdminClient } from "@/lib/supabase/admin";
 import { getFromEmail, getResendClient } from "@/lib/email/resend";
+import { siteUrl } from "@/lib/site";
 import {
   grantMatchesPreferences,
   renderWeeklyDigestHtml,
@@ -41,7 +42,7 @@ export async function runWeeklyDigest(): Promise<DigestResult> {
 
   const { data: preferences, error: prefsError } = await supabase
     .from("alert_preferences")
-    .select("user_id, enabled, sectors, regions")
+    .select("user_id, enabled, sectors, regions, unsubscribe_token")
     .eq("enabled", true);
 
   if (prefsError) {
@@ -50,6 +51,7 @@ export async function runWeeklyDigest(): Promise<DigestResult> {
 
   const resend = getResendClient();
   const from = getFromEmail();
+  const base = siteUrl();
 
   for (const pref of preferences ?? []) {
     const { data: profile } = await supabase
@@ -114,6 +116,10 @@ export async function runWeeklyDigest(): Promise<DigestResult> {
 
     if (matching.length === 0) continue;
 
+    const unsubscribeUrl = pref.unsubscribe_token
+      ? `${base}/api/alerts/unsubscribe?token=${pref.unsubscribe_token}`
+      : undefined;
+
     try {
       await resend.emails.send({
         from,
@@ -130,7 +136,17 @@ export async function runWeeklyDigest(): Promise<DigestResult> {
             region: g.region as string[] | null,
           })),
           email,
+          unsubscribeUrl,
         ),
+        // One-click unsubscribe (RFC 8058) — improves inbox placement.
+        ...(unsubscribeUrl
+          ? {
+              headers: {
+                "List-Unsubscribe": `<${unsubscribeUrl}>`,
+                "List-Unsubscribe-Post": "List-Unsubscribe=One-Click",
+              },
+            }
+          : {}),
       });
 
       await supabase

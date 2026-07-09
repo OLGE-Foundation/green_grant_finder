@@ -14,6 +14,7 @@ type DigestGrant = {
 export function renderWeeklyDigestHtml(
   grants: DigestGrant[],
   userEmail: string,
+  unsubscribeUrl?: string,
 ): string {
   const items = grants
     .map((grant) => {
@@ -51,7 +52,11 @@ export function renderWeeklyDigestHtml(
       </p>
       <ul style="list-style:none;padding:0;margin:0">${items}</ul>
       <p style="color:#71717a;font-size:12px;margin-top:24px">
-        Manage alert preferences on your saved grants page.
+        You're receiving this because you enabled grant alerts.${
+          unsubscribeUrl
+            ? ` <a href="${escapeHtml(unsubscribeUrl)}" style="color:#047857">Unsubscribe</a> from these emails.`
+            : ""
+        }
       </p>
     </div>
   </body>
