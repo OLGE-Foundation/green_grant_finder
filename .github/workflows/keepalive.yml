@@ -1,0 +1,38 @@
+name: Supabase Keep-Alive
+
+# Free Supabase projects pause after 7 days with no activity. This job pings the
+# database once a day so the project never goes idle long enough to be paused.
+on:
+  schedule:
+    - cron: "0 6 * * *" # every day at 06:00 UTC
+  workflow_dispatch: # allow a manual run from the Actions tab
+
+jobs:
+  ping:
+    name: Ping Supabase
+    runs-on: ubuntu-latest
+    env:
+      # Same secrets the scraper already uses (Settings → Secrets and variables → Actions).
+      SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+      NEXT_PUBLIC_SUPABASE_URL: ${{ secrets.NEXT_PUBLIC_SUPABASE_URL }}
+      SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
+    steps:
+      - name: Ping the grants table
+        run: |
+          BASE="${SUPABASE_URL:-$NEXT_PUBLIC_SUPABASE_URL}"
+          if [ -z "$BASE" ] || [ -z "$SUPABASE_SERVICE_ROLE_KEY" ]; then
+            echo "::error::Missing secrets. Need SUPABASE_URL (or NEXT_PUBLIC_SUPABASE_URL) and SUPABASE_SERVICE_ROLE_KEY."
+            exit 1
+          fi
+          BASE="${BASE%/}"
+          echo "Pinging $BASE/rest/v1/grants ..."
+          code=$(curl -s -o /dev/null -w "%{http_code}" \
+            "$BASE/rest/v1/grants?select=id&limit=1" \
+            -H "apikey: $SUPABASE_SERVICE_ROLE_KEY" \
+            -H "Authorization: Bearer $SUPABASE_SERVICE_ROLE_KEY")
+          echo "Supabase responded with HTTP $code"
+          if [ "$code" -ge 400 ]; then
+            echo "::error::Keep-alive ping failed (HTTP $code)."
+            exit 1
+          fi
+          echo "Keep-alive OK — Supabase activity registered."
