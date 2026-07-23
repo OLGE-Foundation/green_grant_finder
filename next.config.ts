@@ -3,8 +3,8 @@ import type { NextConfig } from "next";
 // Security headers applied to every response. The Content-Security-Policy is
 // intentionally limited to clickjacking / object / base-uri controls so it does
 // not interfere with Next.js' inline bootstrap or Tailwind's inline styles.
-// `frame-ancestors` allows same-origin framing only — if you embed the app in a
-// cross-origin WordPress iframe, add that origin here (e.g. `https://yoursite.com`).
+// `frame-ancestors` lists who may embed this app in an <iframe>: 'self' plus the
+// OLGE WordPress site (both www and apex), so it can be embedded there.
 const securityHeaders = [
   { key: "X-Content-Type-Options", value: "nosniff" },
   { key: "Referrer-Policy", value: "strict-origin-when-cross-origin" },
@@ -18,7 +18,8 @@ const securityHeaders = [
   },
   {
     key: "Content-Security-Policy",
-    value: "frame-ancestors 'self'; object-src 'none'; base-uri 'self'",
+    value:
+      "frame-ancestors 'self' https://ol-ge.org https://www.ol-ge.org; object-src 'none'; base-uri 'self'",
   },
 ];
 

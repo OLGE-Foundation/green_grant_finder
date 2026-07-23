@@ -5,6 +5,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { motion, AnimatePresence } from "framer-motion";
 import { useAuth } from "@/components/auth/AuthProvider";
+import { useIsEmbedded } from "@/lib/hooks/useIsEmbedded";
 
 const navLinks = [
   { href: "/", label: "Directory" },
@@ -17,6 +18,7 @@ export function AppHeader() {
   const { user, loading, openAuthModal, signOut } = useAuth();
   const [isOpen, setIsOpen] = useState(false);
   const isAdmin = Boolean(user?.app_metadata?.is_admin);
+  const embedded = useIsEmbedded();
 
   const startClose = useCallback(() => setIsOpen(false), []);
 
@@ -38,6 +40,10 @@ export function AppHeader() {
     document.addEventListener("keydown", handleKeyDown);
     return () => document.removeEventListener("keydown", handleKeyDown);
   }, [isOpen]);
+
+  // Embedded (WordPress iframe) view hides the app's own nav so it sits cleanly
+  // inside the host site's header. All hooks above run unconditionally first.
+  if (embedded) return null;
 
   return (
     <header className="sticky top-0 z-40 border-b border-white/60 bg-white/70 [backdrop-filter:blur(12px)]">
