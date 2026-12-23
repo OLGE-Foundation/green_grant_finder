@@ -1,0 +1,1324 @@
+[
+ {
+  "title": "8th IKI Small Grants: nature-based solutions",
+  "provider": "International Climate Initiative (IKI), Germany",
+  "description": "Funds local projects that use nature to cut emissions, adapt to climate change or protect biodiversity. Applicants must be non-profits, or companies with a non-profit aim, that have worked for at least three years and are based in the country of the project. The date shown is for the first step, an eligibility check.",
+  "amount_text": "EUR 60,000 to 200,000",
+  "amount_min": 69000,
+  "amount_max": 230000,
+  "sectors": [
+   "Biodiversity",
+   "Climate adaptation"
+  ],
+  "regions": [
+   "South Asia",
+   "Sub-Saharan Africa",
+   "Latin America",
+   "Southeast Asia",
+   "Middle East & North Africa"
+  ],
+  "eligibility": [
+   "NGOs",
+   "SMEs"
+  ],
+  "countries": "Countries that receive official development assistance (ODA)",
+  "deadline": "2027-01-08",
+  "url": "https://iki-small-grants.de/funding/",
+  "source": "curated",
+  "source_ref": null,
+  "status": "approved"
+ },
+ {
+  "title": "IKI Medium Grants 2026",
+  "provider": "International Climate Initiative (IKI), Germany",
+  "description": "Supports civil society and academic partnerships on coastal protection and climate adaptation. The lead applicant must be a non-profit or academic institution based in Germany and work with partners in one or two developing or emerging countries.",
+  "amount_text": "EUR 300,000 to 800,000",
+  "amount_min": 345000,
+  "amount_max": 920000,
+  "sectors": [
+   "Ocean conservation",
+   "Climate adaptation"
+  ],
+  "regions": [
+   "Europe"
+  ],
+  "eligibility": [
+   "NGOs",
+   "Research institutions"
+  ],
+  "countries": "Lead applicants based in Germany, with partners in developing or emerging countries",
+  "deadline": "2027-01-12",
+  "url": "https://www.international-climate-initiative.com/en/find-funding/medium-grants/medium-grants-2026/",
+  "source": "curated",
+  "source_ref": null,
+  "status": "approved"
+ },
+ {
+  "title": "DIV Fund open call",
+  "provider": "Development Innovation Ventures (DIV) Fund",
+  "description": "Funds tested ideas that improve lives in low- and middle-income countries, from first pilots to scaling up. It is open to any sector, farming included, so green projects need to show a clear benefit for people. Applicants must be registered organisations.",
+  "amount_text": "Up to US$300,000 for pilots, US$1 million for testing and US$4 million for scaling",
+  "amount_min": null,
+  "amount_max": 4000000,
+  "sectors": [
+   "Sustainable agriculture"
+  ],
+  "regions": [
+   "South Asia",
+   "Sub-Saharan Africa",
+   "Latin America",
+   "Southeast Asia",
+   "Middle East & North Africa"
+  ],
+  "eligibility": [
+   "NGOs",
+   "Startups",
+   "SMEs",
+   "Research institutions"
+  ],
+  "countries": "Low- and middle-income countries",
+  "deadline": null,
+  "url": "https://www.div.fund/apply",
+  "source": "curated",
+  "source_ref": null,
+  "status": "approved"
+ },
+ {
+  "title": "Fund for Innovation in Development",
+  "provider": "FID, France",
+  "description": "Year-round funding for new approaches to poverty and inequality in low- and middle-income countries. All sectors can apply and climate change is encouraged. There are separate stages for preparing, piloting, evaluating and scaling an idea. Individuals cannot apply.",
+  "amount_text": "EUR 50,000 to 4 million, depending on the stage",
+  "amount_min": 57500,
+  "amount_max": 4600000,
+  "sectors": [
+   "Climate adaptation"
+  ],
+  "regions": [
+   "South Asia",
+   "Sub-Saharan Africa",
+   "Latin America",
+   "Southeast Asia",
+   "Middle East & North Africa"
+  ],
+  "eligibility": [
+   "NGOs",
+   "Research institutions"
+  ],
+  "countries": "Low- and middle-income countries. Check the exceptions on the fund's site.",
+  "deadline": null,
+  "url": "https://fundinnovation.dev/en/launch-project",
+  "source": "curated",
+  "source_ref": null,
+  "status": "approved"
+ },
+ {
+  "title": "Rufford Small Grants",
+  "provider": "The Rufford Foundation",
+  "description": "Supports early-career conservationists who run nature projects in developing countries: threatened species and habitats, conflict between people and wildlife, and community education. Applicants start with a first grant and can apply for larger ones later.",
+  "amount_text": "GBP 7,000 to 18,000, depending on the stage",
+  "amount_min": 9300,
+  "amount_max": 24000,
+  "sectors": [
+   "Biodiversity"
+  ],
+  "regions": [
+   "South Asia",
+   "Sub-Saharan Africa",
+   "Latin America",
+   "Southeast Asia",
+   "Middle East & North Africa"
+  ],
+  "eligibility": [
+   "Individuals"
+  ],
+  "countries": "Emerging and developing economies",
+  "deadline": null,
+  "url": "https://apply.ruffordsmallgrants.org/",
+  "source": "curated",
+  "source_ref": null,
+  "status": "approved"
+ },
+ {
+  "title": "Lanka Environment Fund grants",
+  "provider": "Lanka Environment Fund",
+  "description": "Supports Sri Lankan groups working on marine conservation, land ecosystems, waste and responsible tourism. Contact the fund before you apply. The amount depends on what the project needs.",
+  "amount_text": null,
+  "amount_min": null,
+  "amount_max": null,
+  "sectors": [
+   "Ocean conservation",
+   "Biodiversity"
+  ],
+  "regions": [
+   "South Asia"
+  ],
+  "eligibility": [
+   "NGOs"
+  ],
+  "countries": "Sri Lanka",
+  "deadline": null,
+  "url": "https://www.lankaenvironmentfund.org/grants",
+  "source": "curated",
+  "source_ref": null,
+  "status": "approved"
+ },
+ {
+  "title": "30x30 Southeast Asia Ocean Fund",
+  "provider": "Asia Community Foundation",
+  "description": "Backs marine and coastal conservation that helps protect 30% of the ocean by 2030, over more than one year. Open to local and international NGOs, research institutions and civil society organisations. Individuals and companies cannot apply.",
+  "amount_text": "Up to US$250,000",
+  "amount_min": null,
+  "amount_max": 250000,
+  "sectors": [
+   "Ocean conservation",
+   "Biodiversity"
+  ],
+  "regions": [
+   "Southeast Asia"
+  ],
+  "eligibility": [
+   "NGOs",
+   "Research institutions"
+  ],
+  "countries": "All Southeast Asian countries",
+  "deadline": null,
+  "url": "https://www.asiacf.org/30x30Fund/",
+  "source": "curated",
+  "source_ref": null,
+  "status": "approved"
+ },
+ {
+  "title": "SG Eco Fund: Climate Adaptation Package",
+  "provider": "Ministry of Sustainability and the Environment, Singapore",
+  "description": "Pays for projects that help Singapore cope with heat, floods and water stress, or that support local produce. It covers up to 90% of the cost. Applications are taken until the date shown or until the money runs out.",
+  "amount_text": "Up to 90% of costs, at most S$1 million",
+  "amount_min": null,
+  "amount_max": 770000,
+  "sectors": [
+   "Climate adaptation",
+   "Sustainable agriculture"
+  ],
+  "regions": [
+   "Southeast Asia"
+  ],
+  "eligibility": [
+   "NGOs",
+   "Startups",
+   "SMEs",
+   "Individuals"
+  ],
+  "countries": "Singapore",
+  "deadline": "2028-04-30",
+  "url": "https://www.mse.gov.sg/take-action/sgecofund/climate-adaptation-package/",
+  "source": "curated",
+  "source_ref": null,
+  "status": "approved"
+ },
+ {
+  "title": "IDEA WILD equipment grants",
+  "provider": "IDEA WILD",
+  "description": "Gives field equipment, not cash, to people who do biodiversity research, conservation or education. Requests are usually for items such as cameras, binoculars and GPS units.",
+  "amount_text": "Equipment worth up to US$1,500",
+  "amount_min": null,
+  "amount_max": 1500,
+  "sectors": [
+   "Biodiversity"
+  ],
+  "regions": [
+   "Global"
+  ],
+  "eligibility": [
+   "Individuals"
+  ],
+  "countries": "Worldwide",
+  "deadline": null,
+  "url": "https://ideawild.org/application-guidelines/",
+  "source": "curated",
+  "source_ref": null,
+  "status": "approved"
+ },
+ {
+  "title": "Asian elephant project funding",
+  "provider": "Asian Elephant Support",
+  "description": "Funds work for Asian elephants in the countries where they live: training vets and mahouts, reducing conflict with people, habitat, education and surveys. Projects that are part of an academic degree are not funded.",
+  "amount_text": null,
+  "amount_min": null,
+  "amount_max": null,
+  "sectors": [
+   "Biodiversity"
+  ],
+  "regions": [
+   "South Asia",
+   "Southeast Asia"
+  ],
+  "eligibility": [
+   "NGOs",
+   "Individuals"
+  ],
+  "countries": "Countries where Asian elephants live",
+  "deadline": null,
+  "url": "https://www.asianelephantsupport.org/funding-requests",
+  "source": "curated",
+  "source_ref": null,
+  "status": "approved"
+ },
+ {
+  "title": "Accountability Accelerator grants",
+  "provider": "Accountability Accelerator",
+  "description": "Supports organisations that hold companies and financial institutions to account for their effect on nature. Applications are read all year.",
+  "amount_text": "US$50,000 to 100,000",
+  "amount_min": 50000,
+  "amount_max": 100000,
+  "sectors": [
+   "Biodiversity"
+  ],
+  "regions": [
+   "Sub-Saharan Africa",
+   "Latin America",
+   "Southeast Asia"
+  ],
+  "eligibility": [
+   "NGOs"
+  ],
+  "countries": "Africa, South America and Southeast Asia",
+  "deadline": null,
+  "url": "https://accountabilityaccelerator.org/grantmaking/",
+  "source": "curated",
+  "source_ref": null,
+  "status": "approved"
+ },
+ {
+  "title": "IMATA Conservation Fund",
+  "provider": "International Marine Animal Trainer's Association",
+  "description": "Small grants for non-profit projects that protect marine animals in the wild. Applications are accepted all year.",
+  "amount_text": "Up to US$5,000",
+  "amount_min": null,
+  "amount_max": 5000,
+  "sectors": [
+   "Ocean conservation"
+  ],
+  "regions": [
+   "Global"
+  ],
+  "eligibility": [
+   "NGOs"
+  ],
+  "countries": "Worldwide",
+  "deadline": null,
+  "url": "https://www.imata.org/conservation_fund_new",
+  "source": "curated",
+  "source_ref": null,
+  "status": "approved"
+ },
+ {
+  "title": "Cambridge-Africa Climate Collaborative Research Fund",
+  "provider": "Cambridge-Africa, University of Cambridge",
+  "description": "Funds joint climate research by a researcher at an African institution and one at Cambridge. There are three levels of award, for starting, growing or continuing a collaboration.",
+  "amount_text": "GBP 25,000 to 80,000",
+  "amount_min": 33000,
+  "amount_max": 106000,
+  "sectors": [
+   "Climate adaptation"
+  ],
+  "regions": [
+   "Sub-Saharan Africa"
+  ],
+  "eligibility": [
+   "Research institutions"
+  ],
+  "countries": "African institutions, together with a Cambridge researcher",
+  "deadline": "2027-01-15",
+  "url": "https://www.cambridge-africa.cam.ac.uk/initiatives/2026-call-for-applications/",
+  "source": "curated",
+  "source_ref": null,
+  "status": "approved"
+ },
+ {
+  "title": "Applied Conservation Grants 2027",
+  "provider": "Dr. Abigail Ross Foundation for Applied Conservation",
+  "description": "For people who live in countries with wild primates and work to protect them, through skills, local voices or community partnerships. Graduate students, early-career professionals and NGOs are encouraged to apply.",
+  "amount_text": "Up to US$5,000 for six months or less, up to US$10,000 for longer projects",
+  "amount_min": null,
+  "amount_max": 10000,
+  "sectors": [
+   "Biodiversity"
+  ],
+  "regions": [
+   "South Asia",
+   "Sub-Saharan Africa",
+   "Latin America",
+   "Southeast Asia"
+  ],
+  "eligibility": [
+   "Individuals",
+   "NGOs"
+  ],
+  "countries": "Countries where primates live",
+  "deadline": "2027-01-08",
+  "url": "https://www.foundationforappliedconservation.org/grants",
+  "source": "curated",
+  "source_ref": null,
+  "status": "approved"
+ },
+ {
+  "title": "Primate field research grants",
+  "provider": "Primate Conservation, Inc.",
+  "description": "Seed money for field studies of the least known and most endangered primates. Projects in Asia and West Africa are of most interest now. There is a second closing date each year, on 20 September.",
+  "amount_text": "Up to US$5,000, about US$2,500 on average",
+  "amount_min": null,
+  "amount_max": 5000,
+  "sectors": [
+   "Biodiversity"
+  ],
+  "regions": [
+   "South Asia",
+   "Southeast Asia",
+   "Sub-Saharan Africa"
+  ],
+  "eligibility": [
+   "Individuals"
+  ],
+  "countries": "Mainly Asia and West Africa",
+  "deadline": "2027-02-01",
+  "url": "https://www.primate.org/grant_in.htm",
+  "source": "curated",
+  "source_ref": null,
+  "status": "approved"
+ },
+ {
+  "title": "CORDAP High-Reward Call: coral protection and restoration",
+  "provider": "Coral Research & Development Accelerator Platform (CORDAP)",
+  "description": "Backs bold, untested ideas that could make coral protection or restoration much cheaper, faster or larger. Projects run 12 to 18 months. Applicants from high-income countries need a partner from a low- or middle-income country.",
+  "amount_text": "Up to US$600,000",
+  "amount_min": null,
+  "amount_max": 600000,
+  "sectors": [
+   "Ocean conservation"
+  ],
+  "regions": [
+   "Global"
+  ],
+  "eligibility": [
+   "NGOs",
+   "SMEs",
+   "Research institutions"
+  ],
+  "countries": "Worldwide",
+  "deadline": "2027-02-01",
+  "url": "https://cordap.org/our-work/high-reward-call/",
+  "source": "curated",
+  "source_ref": null,
+  "status": "approved"
+ },
+ {
+  "title": "PADI Foundation grants 2027",
+  "provider": "PADI Foundation",
+  "description": "Funds research and education about oceans, rivers and lakes, and about the science of diving. Salaries, overheads, dive training and standard dive gear are not covered.",
+  "amount_text": "Up to US$15,000, most US$5,000 to 10,000",
+  "amount_min": 5000,
+  "amount_max": 15000,
+  "sectors": [
+   "Ocean conservation"
+  ],
+  "regions": [
+   "Global"
+  ],
+  "eligibility": [
+   "Individuals",
+   "Research institutions"
+  ],
+  "countries": "Worldwide",
+  "deadline": "2027-01-15",
+  "url": "https://www.padi.com/us/en/pros-blog/padi-foundation-grant-applications",
+  "source": "curated",
+  "source_ref": null,
+  "status": "approved"
+ },
+ {
+  "title": "Marine Programme",
+  "provider": "The Waterloo Foundation",
+  "description": "Helps fish stocks recover by tackling destructive and illegal fishing and supporting small-scale fisheries. UK charities come first. Organisations elsewhere need a referee with a UK link. Applications close on 1 March and 1 September each year.",
+  "amount_text": "Mostly GBP 100,000 to 150,000 over several years",
+  "amount_min": 133000,
+  "amount_max": 200000,
+  "sectors": [
+   "Ocean conservation"
+  ],
+  "regions": [
+   "Global"
+  ],
+  "eligibility": [
+   "NGOs"
+  ],
+  "countries": "Worldwide, with priority for UK-based charities",
+  "deadline": "2027-03-01",
+  "url": "https://waterloofoundation.org.uk/environmentapplications/",
+  "source": "curated",
+  "source_ref": null,
+  "status": "approved"
+ },
+ {
+  "title": "MSC Student Research Grants",
+  "provider": "Marine Stewardship Council",
+  "description": "For postgraduate students who do research with fisheries that meet, or are working towards, the MSC sustainable fishing standard. Projects last up to 12 months.",
+  "amount_text": "Up to GBP 10,000",
+  "amount_min": null,
+  "amount_max": 13300,
+  "sectors": [
+   "Ocean conservation"
+  ],
+  "regions": [
+   "Global"
+  ],
+  "eligibility": [
+   "Individuals"
+  ],
+  "countries": "Worldwide",
+  "deadline": "2027-02-28",
+  "url": "https://www.msc.org/for-business/fisheries/funding",
+  "source": "curated",
+  "source_ref": null,
+  "status": "approved"
+ },
+ {
+  "title": "Keeling Curve Prize 2027",
+  "provider": "Climate Curve",
+  "description": "Ten prizes for projects that already cut greenhouse gases or take up carbon. Categories include energy, transport and mobility, carbon sinks and finance. Ideas that have not started yet do not qualify.",
+  "amount_text": "US$50,000 for each of ten winners",
+  "amount_min": 50000,
+  "amount_max": 50000,
+  "sectors": [
+   "Clean energy",
+   "Clean transport"
+  ],
+  "regions": [
+   "Global"
+  ],
+  "eligibility": [
+   "NGOs",
+   "Startups",
+   "SMEs",
+   "Research institutions"
+  ],
+  "countries": "Worldwide, except where US sanctions apply",
+  "deadline": "2027-01-15",
+  "url": "https://www.climatecurve.org/kcp",
+  "source": "curated",
+  "source_ref": null,
+  "status": "approved"
+ },
+ {
+  "title": "WRI Ross Center Prize for Cities",
+  "provider": "WRI Ross Center for Sustainable Cities",
+  "description": "A global prize for projects that have already made a city greener, fairer or safer, such as safer streets and greener neighbourhoods. Businesses, NGOs, community groups and local governments can apply.",
+  "amount_text": "US$250,000 for the winner, US$25,000 for each of four finalists",
+  "amount_min": 25000,
+  "amount_max": 250000,
+  "sectors": [
+   "Clean transport",
+   "Climate adaptation"
+  ],
+  "regions": [
+   "Global"
+  ],
+  "eligibility": [
+   "NGOs",
+   "SMEs"
+  ],
+  "countries": "Worldwide",
+  "deadline": "2027-01-13",
+  "url": "https://prizeforcities.org/apply",
+  "source": "curated",
+  "source_ref": null,
+  "status": "approved"
+ },
+ {
+  "title": "The Liveability Challenge 2027",
+  "provider": "Temasek Foundation",
+  "description": "A global call for solutions to the problems of cities in the tropics. The themes are decarbonisation, coping with extreme heat and weather, and oceans. Solutions should be close to market and work in Southeast Asia.",
+  "amount_text": "More than S$5.5 million in total, top ocean solution S$1 million",
+  "amount_min": null,
+  "amount_max": 770000,
+  "sectors": [
+   "Clean energy",
+   "Climate adaptation",
+   "Ocean conservation"
+  ],
+  "regions": [
+   "Global",
+   "Southeast Asia"
+  ],
+  "eligibility": [
+   "Startups",
+   "SMEs"
+  ],
+  "countries": "Teams from anywhere, for use in Southeast Asia",
+  "deadline": "2027-02-12",
+  "url": "https://www.theliveabilitychallenge.org/",
+  "source": "curated",
+  "source_ref": null,
+  "status": "approved"
+ },
+ {
+  "title": "Diesel Emissions Reduction Act (DERA) national grants",
+  "provider": "US Environmental Protection Agency",
+  "description": "Replaces or cleans up old diesel engines and vehicles to cut air pollution. Open to public agencies, and to non-profits that work on transport or air quality. About US$180 million is available in all.",
+  "amount_text": null,
+  "amount_min": null,
+  "amount_max": null,
+  "sectors": [
+   "Clean transport"
+  ],
+  "regions": [
+   "North America"
+  ],
+  "eligibility": [
+   "NGOs"
+  ],
+  "countries": "United States",
+  "deadline": "2027-01-22",
+  "url": "https://www.epa.gov/dera/national",
+  "source": "curated",
+  "source_ref": null,
+  "status": "approved"
+ },
+ {
+  "title": "Kleinhans Fellowship for Community Forestry Research",
+  "provider": "Rainforest Alliance",
+  "description": "Funds two years of research that helps community forest businesses in Central and South America, for example on biodiversity management, markets and governance. Open to graduate-level researchers of any nationality.",
+  "amount_text": "US$20,000 a year for two years",
+  "amount_min": 40000,
+  "amount_max": 40000,
+  "sectors": [
+   "Biodiversity"
+  ],
+  "regions": [
+   "Latin America"
+  ],
+  "eligibility": [
+   "Individuals"
+  ],
+  "countries": "Research in Central or South America",
+  "deadline": "2027-02-28",
+  "url": "https://www.rainforest-alliance.org/fellowships",
+  "source": "curated",
+  "source_ref": null,
+  "status": "approved"
+ },
+ {
+  "title": "Latin American Student Field Research Award",
+  "provider": "American Society of Mammalogists",
+  "description": "Supports field research on mammals in Latin America by graduate students who are citizens of a Latin American country. Six awards are made each year.",
+  "amount_text": "About US$1,500 to 2,250",
+  "amount_min": 1500,
+  "amount_max": 2250,
+  "sectors": [
+   "Biodiversity"
+  ],
+  "regions": [
+   "Latin America"
+  ],
+  "eligibility": [
+   "Individuals"
+  ],
+  "countries": "Latin American citizens, for research in Latin America",
+  "deadline": "2027-03-01",
+  "url": "https://www.mammalsociety.org/committees/latin-american-fellowship",
+  "source": "curated",
+  "source_ref": null,
+  "status": "approved"
+ },
+ {
+  "title": "OSME Conservation Fund",
+  "provider": "Ornithological Society of the Middle East, the Caucasus and Central Asia",
+  "description": "Small grants for projects on threatened birds and important bird areas in the region. About half of all applications are funded. It closes three times a year: 31 January, 31 May and 30 September.",
+  "amount_text": "Usually GBP 1,000 to 2,000",
+  "amount_min": 1330,
+  "amount_max": 2660,
+  "sectors": [
+   "Biodiversity"
+  ],
+  "regions": [
+   "Middle East & North Africa"
+  ],
+  "eligibility": [
+   "NGOs",
+   "Individuals"
+  ],
+  "countries": "Middle East, Caucasus and Central Asia",
+  "deadline": "2027-01-31",
+  "url": "https://www.osme.org/grants/how-to-apply/",
+  "source": "curated",
+  "source_ref": null,
+  "status": "approved"
+ },
+ {
+  "title": "Oregon Conservation and Recreation Fund, winter call",
+  "provider": "Oregon Department of Fish and Wildlife",
+  "description": "Pays for research, habitat restoration, education and access to nature that support Oregon's wildlife action plan. Smaller and newer organisations are encouraged to apply.",
+  "amount_text": "Up to US$50,000",
+  "amount_min": null,
+  "amount_max": 50000,
+  "sectors": [
+   "Biodiversity"
+  ],
+  "regions": [
+   "North America"
+  ],
+  "eligibility": [
+   "NGOs",
+   "Research institutions"
+  ],
+  "countries": "Oregon, United States",
+  "deadline": "2027-02-09",
+  "url": "https://www.dfw.state.or.us/conservationstrategy/OCRF/grants.html",
+  "source": "curated",
+  "source_ref": null,
+  "status": "approved"
+ },
+ {
+  "title": "European Invasive Alien Species Rapid-Response Fund",
+  "provider": "IUCN Save Our Species, funded by the European Union",
+  "description": "Quick funding to stop newly found invasive species before they spread. Projects can last up to 12 months. The call may close early if the money runs out.",
+  "amount_text": "EUR 10,000 to 50,000",
+  "amount_min": 11500,
+  "amount_max": 57500,
+  "sectors": [
+   "Biodiversity"
+  ],
+  "regions": [
+   "Europe"
+  ],
+  "eligibility": [
+   "NGOs",
+   "Research institutions"
+  ],
+  "countries": "EU member states",
+  "deadline": "2027-02-10",
+  "url": "https://iucnsos.org/initiative/european-invasive-alien-species-rapid-response-fund/",
+  "source": "curated",
+  "source_ref": null,
+  "status": "approved"
+ },
+ {
+  "title": "HCLTech Global Grant, Edition IV",
+  "provider": "HCLTech",
+  "description": "For non-profits with climate action that can be repeated and scaled, such as sustainable farming, water security, restoring ecosystems and protecting biodiversity. The organisation must be registered in the country of the project.",
+  "amount_text": "US$500,000 for the winner, US$250,000 for each of three runners-up",
+  "amount_min": 250000,
+  "amount_max": 500000,
+  "sectors": [
+   "Climate adaptation",
+   "Biodiversity",
+   "Sustainable agriculture"
+  ],
+  "regions": [
+   "North America",
+   "Latin America",
+   "Europe",
+   "Southeast Asia",
+   "South Asia",
+   "Sub-Saharan Africa",
+   "Middle East & North Africa"
+  ],
+  "eligibility": [
+   "NGOs"
+  ],
+  "countries": "24 countries, including the US, Canada, Mexico, Brazil, Guatemala, the UK, Germany, Sri Lanka, Malaysia, the Philippines, Vietnam, Morocco and South Africa",
+  "deadline": "2027-01-24",
+  "url": "https://globalgrant.hcltech.com/",
+  "source": "curated",
+  "source_ref": null,
+  "status": "approved"
+ },
+ {
+  "title": "Yayasan PETRONAS open grant call",
+  "provider": "Yayasan PETRONAS",
+  "description": "Three-year grants for Malaysian organisations. The environment strand, Planting Tomorrow, covers conservation and nature-based solutions. Applicants must have been registered in Malaysia for at least three years, and non-profits are preferred.",
+  "amount_text": "Up to RM1 million",
+  "amount_min": null,
+  "amount_max": 240000,
+  "sectors": [
+   "Biodiversity"
+  ],
+  "regions": [
+   "Southeast Asia"
+  ],
+  "eligibility": [
+   "NGOs",
+   "SMEs",
+   "Research institutions"
+  ],
+  "countries": "Malaysia",
+  "deadline": null,
+  "url": "https://www.yayasanpetronas.com.my/grant-calls/",
+  "source": "curated",
+  "source_ref": null,
+  "status": "approved"
+ },
+ {
+  "title": "Conservation and Climate micro-grants",
+  "provider": "The Awesome Foundation, Conservation and Climate chapter",
+  "description": "A small, simple grant every two months for one person or a small team with a new idea for nature or the climate. Salaries, running costs and established projects are not funded. If you miss this date, the next one is 26 March 2027.",
+  "amount_text": "US$1,000",
+  "amount_min": 1000,
+  "amount_max": 1000,
+  "sectors": [
+   "Biodiversity",
+   "Climate adaptation"
+  ],
+  "regions": [
+   "Global"
+  ],
+  "eligibility": [
+   "Individuals"
+  ],
+  "countries": "Worldwide",
+  "deadline": "2027-01-29",
+  "url": "https://www.awesomefoundation.org/en/chapters/conservationandclimate",
+  "source": "curated",
+  "source_ref": null,
+  "status": "approved"
+ },
+ {
+  "title": "Global Impact Cash Grants",
+  "provider": "Cisco Foundation",
+  "description": "Year-round grants for non-profits that use technology to help underserved people. Climate resilience is one of four areas and includes clean energy, regenerative farming and conservation. More than 65% of the people served must be economically underserved.",
+  "amount_text": "Up to US$100,000 for a first grant",
+  "amount_min": null,
+  "amount_max": 100000,
+  "sectors": [
+   "Clean energy",
+   "Sustainable agriculture",
+   "Climate adaptation"
+  ],
+  "regions": [
+   "Global"
+  ],
+  "eligibility": [
+   "NGOs"
+  ],
+  "countries": "Worldwide",
+  "deadline": null,
+  "url": "https://www.cisco.com/site/us/en/about/purpose/community-resilience/investments/global-impact-cash-grants.html",
+  "source": "curated",
+  "source_ref": null,
+  "status": "approved"
+ },
+ {
+  "title": "Rapid Response Facility",
+  "provider": "Rapid Response Facility",
+  "description": "Emergency grants when a sudden threat hits a natural World Heritage site in a developing country. Replies usually come within eight working days, but requests are not processed from 16 December to 4 January. Ongoing problems are not funded.",
+  "amount_text": "Up to US$40,000",
+  "amount_min": null,
+  "amount_max": 40000,
+  "sectors": [
+   "Biodiversity"
+  ],
+  "regions": [
+   "South Asia",
+   "Sub-Saharan Africa",
+   "Latin America",
+   "Southeast Asia",
+   "Middle East & North Africa"
+  ],
+  "eligibility": [
+   "NGOs",
+   "SMEs"
+  ],
+  "countries": "Countries that receive official development assistance (ODA)",
+  "deadline": null,
+  "url": "https://rapid-response.org/how-to-apply/",
+  "source": "curated",
+  "source_ref": null,
+  "status": "approved"
+ },
+ {
+  "title": "Five Star Community Agriculture Grants 2027",
+  "provider": "National Fish and Wildlife Foundation",
+  "description": "Funds local partnerships that support community farming, food systems or soil health and also help fish and wildlife. Five or more partners are needed, and the applicant side must add 75 cents for every dollar.",
+  "amount_text": "US$30,000 to 200,000",
+  "amount_min": 30000,
+  "amount_max": 200000,
+  "sectors": [
+   "Sustainable agriculture",
+   "Biodiversity"
+  ],
+  "regions": [
+   "North America"
+  ],
+  "eligibility": [
+   "NGOs",
+   "Research institutions"
+  ],
+  "countries": "United States",
+  "deadline": "2027-01-29",
+  "url": "https://www.nfwf.org/programs/five-star-program/five-star-grant-program-community-agriculture-2027-request-proposals",
+  "source": "curated",
+  "source_ref": null,
+  "status": "approved"
+ },
+ {
+  "title": "Alaska Marine Education and Training Mini-Grants",
+  "provider": "US Department of Commerce, NOAA Fisheries",
+  "description": "Small grants for training, education and exchange about fisheries and the marine environment in Alaska and the North Pacific.",
+  "amount_text": "US$15,000 to 75,000",
+  "amount_min": 15000,
+  "amount_max": 75000,
+  "sectors": [
+   "Ocean conservation"
+  ],
+  "regions": [
+   "North America"
+  ],
+  "eligibility": [
+   "NGOs",
+   "SMEs",
+   "Individuals",
+   "Research institutions"
+  ],
+  "countries": "United States (Alaska)",
+  "deadline": "2028-05-01",
+  "url": "https://www.grants.gov/search-results-detail/362034",
+  "source": "curated",
+  "source_ref": "us:362034",
+  "status": "approved"
+ },
+ {
+  "title": "Strategic Innovation Open Call",
+  "provider": "EIT Urban Mobility",
+  "description": "Helps bring new urban mobility solutions to market: city logistics, public and shared transport, mobility data, electric transport and other clean fuels. Teams need at least two organisations from two different countries. A later round closes on 3 June 2027.",
+  "amount_text": "Up to EUR 2 million, covering at most 65% of costs",
+  "amount_min": null,
+  "amount_max": 2300000,
+  "sectors": [
+   "Clean transport"
+  ],
+  "regions": [
+   "Europe"
+  ],
+  "eligibility": [
+   "Startups",
+   "SMEs",
+   "Research institutions"
+  ],
+  "countries": "EU member states and countries linked to Horizon Europe",
+  "deadline": "2027-01-28",
+  "url": "https://www.eiturbanmobility.eu/call-for-proposals/strategic-innovation-open-call/",
+  "source": "curated",
+  "source_ref": null,
+  "status": "approved"
+ },
+ {
+  "title": "Monaco Ocean Protection Challenge 2027",
+  "provider": "Prince Albert II of Monaco Foundation and partners",
+  "description": "A competition for students, recent graduates and companies under three years old with ideas that protect the ocean. Finalists get mentoring and present in Monaco in June 2027. The prizes are not stated yet.",
+  "amount_text": null,
+  "amount_min": null,
+  "amount_max": null,
+  "sectors": [
+   "Ocean conservation"
+  ],
+  "regions": [
+   "Global"
+  ],
+  "eligibility": [
+   "Startups",
+   "Individuals"
+  ],
+  "countries": "Worldwide",
+  "deadline": "2027-01-31",
+  "url": "https://www.fpa2.org/en/news/applications-open-for-the-2027-monaco-ocean-protection-challenge-08572",
+  "source": "curated",
+  "source_ref": null,
+  "status": "approved"
+ },
+ {
+  "title": "FAO Awards: Champion, Achievement and Innovation",
+  "provider": "Food and Agriculture Organization of the United Nations",
+  "description": "Awards for people and organisations that have made a real difference to food and farming, including new and more sustainable ways to produce food. The closing date was extended to the one shown.",
+  "amount_text": null,
+  "amount_min": null,
+  "amount_max": null,
+  "sectors": [
+   "Sustainable agriculture"
+  ],
+  "regions": [
+   "Global"
+  ],
+  "eligibility": [
+   "NGOs",
+   "SMEs",
+   "Individuals",
+   "Research institutions"
+  ],
+  "countries": "Worldwide",
+  "deadline": "2027-01-15",
+  "url": "https://www.fao.org/fao-awards/en",
+  "source": "curated",
+  "source_ref": null,
+  "status": "approved"
+ },
+ {
+  "title": "Living labs for restoring ecosystems",
+  "provider": "European Commission, Horizon Europe",
+  "description": "Sets up places where researchers, land managers and communities work out together how to restore nature and make it more resilient. Projects are normally run by a group of organisations from several countries.",
+  "amount_text": "EUR 10,000,000 per project",
+  "amount_min": 11500000.0,
+  "amount_max": 11500000.0,
+  "sectors": [
+   "Biodiversity"
+  ],
+  "regions": [
+   "Europe"
+  ],
+  "eligibility": [
+   "NGOs",
+   "SMEs",
+   "Research institutions"
+  ],
+  "countries": "EU member states and countries linked to Horizon Europe. See the call for others.",
+  "deadline": "2027-01-14",
+  "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-NATURE-2027-02-02",
+  "source": "curated",
+  "source_ref": "eu:HORIZON-NATURE-2027-02-02",
+  "status": "approved"
+ },
+ {
+  "title": "Networking to scale up living labs for nature restoration",
+  "provider": "European Commission, Horizon Europe",
+  "description": "Connects living labs that restore nature, so that solutions spread and obstacles are dealt with. Projects are normally run by a group of organisations from several countries.",
+  "amount_text": "EUR 4,000,000 per project",
+  "amount_min": 4600000.0,
+  "amount_max": 4600000.0,
+  "sectors": [
+   "Biodiversity"
+  ],
+  "regions": [
+   "Europe"
+  ],
+  "eligibility": [
+   "NGOs",
+   "SMEs",
+   "Research institutions"
+  ],
+  "countries": "EU member states and countries linked to Horizon Europe. See the call for others.",
+  "deadline": "2027-01-14",
+  "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-NATURE-2027-02-03",
+  "source": "curated",
+  "source_ref": "eu:HORIZON-NATURE-2027-02-03",
+  "status": "approved"
+ },
+ {
+  "title": "Fighting wildlife trafficking and invasive species",
+  "provider": "European Commission, Horizon Europe",
+  "description": "Develops new ways to prevent, detect and act on wildlife trafficking and invasive alien species. Projects are normally run by a group of organisations from several countries.",
+  "amount_text": "EUR 13,000,000 per project",
+  "amount_min": 14949999.999999998,
+  "amount_max": 14949999.999999998,
+  "sectors": [
+   "Biodiversity"
+  ],
+  "regions": [
+   "Europe"
+  ],
+  "eligibility": [
+   "NGOs",
+   "SMEs",
+   "Research institutions"
+  ],
+  "countries": "EU member states and countries linked to Horizon Europe. See the call for others.",
+  "deadline": "2027-01-14",
+  "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-NATURE-2027-02-04",
+  "source": "curated",
+  "source_ref": "eu:HORIZON-NATURE-2027-02-04",
+  "status": "approved"
+ },
+ {
+  "title": "A stronger Global Ocean Observing System",
+  "provider": "European Commission, Horizon Europe",
+  "description": "Improves how the ocean is watched and measured, to support climate resilience and the protection of marine life. Projects are normally run by a group of organisations from several countries.",
+  "amount_text": "EUR 50,000,000 per project",
+  "amount_min": 57499999.99999999,
+  "amount_max": 57499999.99999999,
+  "sectors": [
+   "Ocean conservation",
+   "Biodiversity",
+   "Climate adaptation"
+  ],
+  "regions": [
+   "Europe"
+  ],
+  "eligibility": [
+   "NGOs",
+   "SMEs",
+   "Research institutions"
+  ],
+  "countries": "EU member states and countries linked to Horizon Europe. See the call for others.",
+  "deadline": "2027-02-16",
+  "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-NATURE-2027-04-01",
+  "source": "curated",
+  "source_ref": "eu:HORIZON-NATURE-2027-04-01",
+  "status": "approved"
+ },
+ {
+  "title": "Understanding and predicting extreme weather in a changing climate",
+  "provider": "European Commission, Horizon Europe",
+  "description": "Research into how extreme events form, combine and can be predicted as the climate changes. Projects are normally run by a group of organisations from several countries.",
+  "amount_text": "EUR 6,000,000 per project",
+  "amount_min": 6899999.999999999,
+  "amount_max": 6899999.999999999,
+  "sectors": [
+   "Climate adaptation"
+  ],
+  "regions": [
+   "Europe"
+  ],
+  "eligibility": [
+   "NGOs",
+   "SMEs",
+   "Research institutions"
+  ],
+  "countries": "EU member states and countries linked to Horizon Europe. See the call for others.",
+  "deadline": "2027-03-04",
+  "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-01-D1-07",
+  "source": "curated",
+  "source_ref": "eu:HORIZON-CL5-2027-01-D1-07",
+  "status": "approved"
+ },
+ {
+  "title": "Understanding and avoiding maladaptation to climate change",
+  "provider": "European Commission, Horizon Europe",
+  "description": "Research into adaptation measures that backfire, and how to plan better ones. Projects are normally run by a group of organisations from several countries.",
+  "amount_text": "EUR 5,000,000 to 6,000,000 per project",
+  "amount_min": 5750000.0,
+  "amount_max": 6899999.999999999,
+  "sectors": [
+   "Climate adaptation"
+  ],
+  "regions": [
+   "Europe"
+  ],
+  "eligibility": [
+   "NGOs",
+   "SMEs",
+   "Research institutions"
+  ],
+  "countries": "EU member states and countries linked to Horizon Europe. See the call for others.",
+  "deadline": "2027-03-04",
+  "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-01-D1-10",
+  "source": "curated",
+  "source_ref": "eu:HORIZON-CL5-2027-01-D1-10",
+  "status": "approved"
+ },
+ {
+  "title": "Better wave and tidal energy systems",
+  "provider": "European Commission, Horizon Europe",
+  "description": "Develops new technology that makes wave and tidal energy work better. Projects are normally run by a group of organisations from several countries.",
+  "amount_text": "EUR 43,000,000 per project",
+  "amount_min": 49449999.99999999,
+  "amount_max": 49449999.99999999,
+  "sectors": [
+   "Clean energy"
+  ],
+  "regions": [
+   "Europe"
+  ],
+  "eligibility": [
+   "NGOs",
+   "SMEs",
+   "Research institutions"
+  ],
+  "countries": "EU member states and countries linked to Horizon Europe. See the call for others.",
+  "deadline": "2027-03-31",
+  "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-02-D3-09",
+  "source": "curated",
+  "source_ref": "eu:HORIZON-CL5-2027-02-D3-09",
+  "status": "approved"
+ },
+ {
+  "title": "Renewable Energy Valleys in Africa",
+  "provider": "European Commission, Horizon Europe",
+  "description": "Builds local renewable energy systems that make energy more secure and easier to get in Africa. African organisations can take part. Projects are normally run by a group of organisations from several countries.",
+  "amount_text": "EUR 4,500,000 per project",
+  "amount_min": 5175000.0,
+  "amount_max": 5175000.0,
+  "sectors": [
+   "Clean energy"
+  ],
+  "regions": [
+   "Sub-Saharan Africa",
+   "Europe"
+  ],
+  "eligibility": [
+   "NGOs",
+   "SMEs",
+   "Research institutions"
+  ],
+  "countries": "African Union and EU member states. See the call for others.",
+  "deadline": "2027-03-31",
+  "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-02-D3-10",
+  "source": "curated",
+  "source_ref": "eu:HORIZON-CL5-2027-02-D3-10",
+  "status": "approved"
+ },
+ {
+  "title": "Zero-emission coaches and long-distance buses",
+  "provider": "European Commission, Horizon Europe",
+  "description": "Shows zero-emission coaches and buses at work on long routes, where they are still rare. Projects are normally run by a group of organisations from several countries.",
+  "amount_text": "EUR 13,500,000 per project",
+  "amount_min": 15524999.999999998,
+  "amount_max": 15524999.999999998,
+  "sectors": [
+   "Clean transport"
+  ],
+  "regions": [
+   "Europe"
+  ],
+  "eligibility": [
+   "NGOs",
+   "SMEs",
+   "Research institutions"
+  ],
+  "countries": "EU member states and countries linked to Horizon Europe. See the call for others.",
+  "deadline": "2027-04-14",
+  "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-03-D5-04",
+  "source": "curated",
+  "source_ref": "eu:HORIZON-CL5-2027-03-D5-04",
+  "status": "approved"
+ },
+ {
+  "title": "Reducing the harm ships do to marine and river life",
+  "provider": "European Commission, Horizon Europe",
+  "description": "Develops ways to limit the effect of shipping on ecosystems at sea and on inland waters. Projects are normally run by a group of organisations from several countries.",
+  "amount_text": "EUR 7,000,000 per project",
+  "amount_min": 8049999.999999999,
+  "amount_max": 8049999.999999999,
+  "sectors": [
+   "Clean transport",
+   "Ocean conservation",
+   "Biodiversity"
+  ],
+  "regions": [
+   "Europe"
+  ],
+  "eligibility": [
+   "NGOs",
+   "SMEs",
+   "Research institutions"
+  ],
+  "countries": "EU member states and countries linked to Horizon Europe. See the call for others.",
+  "deadline": "2027-04-14",
+  "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-03-D5-17",
+  "source": "curated",
+  "source_ref": "eu:HORIZON-CL5-2027-03-D5-17",
+  "status": "approved"
+ },
+ {
+  "title": "Bringing climate resilience solutions closer to the market",
+  "provider": "European Commission, Horizon Europe",
+  "description": "Helps new solutions for climate preparedness and resilience move from testing to use. Projects are normally run by a group of organisations from several countries.",
+  "amount_text": "EUR 20,000,000 per project",
+  "amount_min": 23000000.0,
+  "amount_max": 23000000.0,
+  "sectors": [
+   "Climate adaptation"
+  ],
+  "regions": [
+   "Europe"
+  ],
+  "eligibility": [
+   "NGOs",
+   "SMEs",
+   "Research institutions"
+  ],
+  "countries": "EU member states and countries linked to Horizon Europe. See the call for others.",
+  "deadline": "2027-02-16",
+  "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-BRIDGING-2027-04-03",
+  "source": "curated",
+  "source_ref": "eu:HORIZON-BRIDGING-2027-04-03",
+  "status": "approved"
+ },
+ {
+  "title": "Global Youth Climate Action Fund micro-grants 2026",
+  "provider": "Global Youth Climate Action Fund (GYCAF)",
+  "description": "For youth-led groups in communities on the front line of climate change. Projects can cover sustainable farming, oceans, clean energy, nature-based solutions or skills. At least 80% of the core team must be 18 to 30 years old.",
+  "amount_text": "Up to US$1,000",
+  "amount_min": null,
+  "amount_max": 1000,
+  "sectors": [
+   "Clean energy",
+   "Sustainable agriculture",
+   "Ocean conservation"
+  ],
+  "regions": [
+   "South Asia",
+   "Sub-Saharan Africa",
+   "Latin America",
+   "Southeast Asia",
+   "Middle East & North Africa"
+  ],
+  "eligibility": [
+   "NGOs"
+  ],
+  "countries": "Front-line and Global South communities",
+  "deadline": "2026-12-31",
+  "url": "https://gycaf.org/grant-focus/grant-guidelines/",
+  "source": "curated",
+  "source_ref": null,
+  "status": "approved"
+ },
+ {
+  "title": "Sustainable Land Use grant call for Southeast Asia",
+  "provider": "Philanthropy Asia Alliance",
+  "description": "Supports projects that protect and restore land, or make farming more sustainable, in Southeast Asia. NGOs, research groups and enterprises can apply.",
+  "amount_text": "From S$200,000",
+  "amount_min": 154000,
+  "amount_max": null,
+  "sectors": [
+   "Sustainable agriculture",
+   "Biodiversity"
+  ],
+  "regions": [
+   "Southeast Asia"
+  ],
+  "eligibility": [
+   "NGOs",
+   "SMEs",
+   "Research institutions"
+  ],
+  "countries": "Southeast Asia",
+  "deadline": "2026-12-31",
+  "url": "https://philanthropyasiaalliance.org/insights/blog/sustainable-land-use-grant-call-for-southeast-asia",
+  "source": "curated",
+  "source_ref": null,
+  "status": "approved"
+ },
+ {
+  "title": "Global Raptor Research and Conservation Grant",
+  "provider": "HawkWatch International",
+  "description": "Supports research on birds of prey and their conservation by citizens or residents of the country where the project takes place. Applicants must be linked to a local NGO or university.",
+  "amount_text": "Up to US$3,500",
+  "amount_min": null,
+  "amount_max": 3500,
+  "sectors": [
+   "Biodiversity"
+  ],
+  "regions": [
+   "South Asia",
+   "Sub-Saharan Africa",
+   "Latin America",
+   "Southeast Asia",
+   "Middle East & North Africa"
+  ],
+  "eligibility": [
+   "Individuals"
+  ],
+  "countries": "All countries outside the US, Canada and Europe",
+  "deadline": "2026-12-31",
+  "url": "https://hawkwatch.org/investing-in-others/grrcg/",
+  "source": "curated",
+  "source_ref": null,
+  "status": "approved"
+ }
+]
