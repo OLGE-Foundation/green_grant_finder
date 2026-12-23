@@ -361,31 +361,6 @@
   "status": "approved"
  },
  {
-  "title": "Primate field research grants",
-  "provider": "Primate Conservation, Inc.",
-  "description": "Seed money for field studies of the least known and most endangered primates. Projects in Asia and West Africa are of most interest now. There is a second closing date each year, on 20 September.",
-  "amount_text": "Up to US$5,000, about US$2,500 on average",
-  "amount_min": null,
-  "amount_max": 5000,
-  "sectors": [
-   "Biodiversity"
-  ],
-  "regions": [
-   "South Asia",
-   "Southeast Asia",
-   "Sub-Saharan Africa"
-  ],
-  "eligibility": [
-   "Individuals"
-  ],
-  "countries": "Mainly Asia and West Africa",
-  "deadline": "2027-02-01",
-  "url": "https://www.primate.org/grant_in.htm",
-  "source": "curated",
-  "source_ref": null,
-  "status": "approved"
- },
- {
   "title": "CORDAP High-Reward Call: coral protection and restoration",
   "provider": "Coral Research & Development Accelerator Platform (CORDAP)",
   "description": "Backs bold, untested ideas that could make coral protection or restoration much cheaper, faster or larger. Projects run 12 to 18 months. Applicants from high-income countries need a partner from a low- or middle-income country.",
