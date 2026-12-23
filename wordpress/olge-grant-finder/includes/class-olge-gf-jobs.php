@@ -163,7 +163,10 @@ class OLGE_GF_Jobs {
 		// Grants.gov's applicant codes. States, counties and tribes have no match here, so grants only for them are left out.
 		$map = array( '12' => 'NGOs', '13' => 'NGOs', '20' => 'Research institutions', '06' => 'Research institutions', '21' => 'Individuals', '22' => 'SMEs', '23' => 'SMEs', '99' => 'any' );
 		$who = array_unique( array_filter( array_map( fn( $t ) => $map[ str_pad( (string) $t['id'], 2, '0', STR_PAD_LEFT ) ] ?? '', $s['applicantTypes'] ?? array() ) ) );
-		$who = in_array( 'any', $who, true ) ? array( 'NGOs', 'SMEs', 'Individuals', 'Research institutions' ) : array_values( $who );
+		if ( in_array( 'any', $who, true ) ) {
+			$who = self::us_anyone( self::summary( (string) ( $s['applicantEligibilityDesc'] ?? '' ), 5000 ) );
+		}
+		$who = array_values( $who );
 		$end = strtotime( preg_replace( '/ \d\d:\d\d:\d\d [AP]M \w+$/', '', (string) ( $s['responseDate'] ?? '' ) ) );
 		$text = self::summary( (string) ( $s['synopsisDesc'] ?? '' ) );
 		// Without a closing date we can't tell when to take it down. Embassies' grants are for one country we can't read reliably.
@@ -175,7 +178,7 @@ class OLGE_GF_Jobs {
 		$max  = $n( 'awardCeiling' );
 		return array(
 			'title'       => self::title( (string) $o['opportunityTitle'] ),
-			'provider'    => self::title( (string) ( $s['agencyName'] ?? 'United States government' ) ),
+			'provider'    => self::us_agency( $o ),
 			'description' => $text,
 			'amount_min'  => null !== $min && null !== $max && $min > $max ? null : $min,
 			'amount_max'  => $max,
@@ -185,6 +188,31 @@ class OLGE_GF_Jobs {
 			'deadline'    => gmdate( 'Y-m-d', $end ),
 			'url'         => 'https://www.grants.gov/search-results-detail/' . (int) $id,
 		);
+	}
+
+	/**
+	 * "Unrestricted" on Grants.gov often comes with a note that only states or tribes can apply, so the note decides.
+	 *
+	 * @return string[]
+	 */
+	private static function us_anyone( string $note ): array {
+		$all  = array(
+			'NGOs'                  => '/non-?\s?profit|501\s?\(c\)|non-?governmental/i',
+			'SMEs'                  => '/(?<!non-)(?<!non)(?<!not-)\bfor-?\s?profit|commercial|small business|private (sector|entit|compan)|\bbusinesses\b/i',
+			'Individuals'           => '/\bindividuals\b/i',
+			'Research institutions' => '/universit|higher education|\bcolleges?\b|research (institut|organi)/i',
+		);
+		$note = trim( implode( ' ', preg_grep( '/not eligible|ineligible|may not apply|cannot apply/i', preg_split( '/(?<=[.;])\s+/', $note ), PREG_GREP_INVERT ) ) );
+		return '' === $note ? array_keys( $all ) : array_keys( array_filter( $all, fn( $re ) => (bool) preg_match( $re, $note ) ) );
+	}
+
+	/** Some agencies put a staff member's name in the agency field. The department's name is used then. */
+	private static function us_agency( array $o ): string {
+		$name = (string) ( $o['synopsis']['agencyName'] ?? '' );
+		if ( '' === $name || preg_match( '/Grantor|Specialist|Officer/i', $name ) ) {
+			$name = (string) ( $o['topAgencyDetails']['agencyName'] ?? 'United States government' );
+		}
+		return self::title( $name );
 	}
 
 	/** Titles in capitals are hard to read. */
