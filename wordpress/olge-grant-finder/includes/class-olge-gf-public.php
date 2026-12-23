@@ -145,7 +145,7 @@ class OLGE_GF_Public {
 		);
 		get_header();
 		$img = OLGE_GF_Data::settings()['band_image'];
-		echo '<main class="gf gf-single"><p class="gf-band"' . ( $img ? ' style="--gf-band:url(' . esc_url( $img ) . ')"' : '' ) . '><a href="' . esc_url( OLGE_GF_Data::finder_url() ) . '">&larr; All grants</a></p>';
+		echo '<main class="gf gf-single"><div class="gf-band"' . ( $img ? ' style="--gf-band:url(' . esc_url( $img ) . ')"' : '' ) . '></div><p class="gf-back"><a href="' . esc_url( OLGE_GF_Data::finder_url() ) . '">&larr; All grants</a></p>';
 		$signin ? self::signin_page() : self::grant_page( self::$grant );
 		echo '</main>';
 		get_footer();

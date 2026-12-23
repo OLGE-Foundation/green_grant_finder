@@ -2,7 +2,7 @@
 /**
  * Plugin Name: OLGE Green Grant Finder
  * Description: The Green Grant Finder, built into the site. Use the shortcode [olge_grant_finder].
- * Version: 2.0.2
+ * Version: 2.0.3
  * Requires PHP: 8.0
  * Author: OLGE Foundation
  * License: GPL-2.0-or-later
@@ -10,7 +10,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'OLGE_GF_VERSION', '2.0.2' );
+define( 'OLGE_GF_VERSION', '2.0.3' );
 define( 'OLGE_GF_DIR', plugin_dir_path( __FILE__ ) );
 define( 'OLGE_GF_URL', plugin_dir_url( __FILE__ ) );
 
