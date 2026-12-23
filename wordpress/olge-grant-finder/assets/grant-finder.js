@@ -111,9 +111,12 @@
 		});
 	}
 	wire($('#gf-submit-form'), 'submit', (form) => {
-		const box = el('div', { class: 'gf-thanks', tabindex: '-1' }, el('h3', {}, 'Thank you'), el('p', {}, 'Your grant is waiting for review. It appears in the list once we have checked it.'), el('button', { type: 'button', class: 'gf-btn', 'data-gf-close': true }, 'Close'));
-		form.reset(); form.hidden = true; form.after(box); box.focus();
-		form.closest('dialog').addEventListener('close', () => { box.remove(); form.hidden = false; }, { once: true });
+		const box = el('div', { class: 'gf-thanks', tabindex: '-1' }, el('h2', { id: 'gf-thanks-h' }, 'Thank you'), el('p', {}, 'Your grant is waiting for review. It appears in the list once we have checked it.'), el('button', { type: 'button', class: 'gf-btn', 'data-gf-close': true }, 'Close'));
+		const dialog = form.closest('dialog'), label = dialog.getAttribute('aria-labelledby');
+		const rest = [...dialog.children].filter((c) => !c.matches('.gf-x'));
+		form.reset(); rest.forEach((c) => { c.hidden = true; }); dialog.append(box);
+		dialog.setAttribute('aria-labelledby', 'gf-thanks-h'); box.focus();
+		dialog.addEventListener('close', () => { box.remove(); rest.forEach((c) => { c.hidden = false; }); dialog.setAttribute('aria-labelledby', label); }, { once: true });
 	});
 	$$('.gf-login-form').forEach((f) => wire(f, 'login', () => {
 		const mail = f.elements.email.value;
