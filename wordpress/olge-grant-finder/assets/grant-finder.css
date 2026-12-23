@@ -93,7 +93,7 @@
 /* Grant page */
 /* The site's white menu sits on top of the page, so grant pages start with a green band behind it. */
 .gf.gf-single{padding-top:0}
-.gf .gf-band{background:var(--gf-deep);box-shadow:0 0 0 100vmax var(--gf-deep);clip-path:inset(0 -100vmax);padding:var(--gf-header,170px) 0 84px;margin-bottom:-60px}
+.gf .gf-band{background:var(--gf-deep);box-shadow:0 0 0 100vmax var(--gf-deep);clip-path:inset(0 -100vmax);padding:var(--gf-header,170px) 0 32px;margin-bottom:32px}
 .gf .gf-band a{color:#fff;font-weight:600}
 .gf .gf-band[style]{position:relative;background:none;box-shadow:none;clip-path:none}
 .gf-band[style]::before{content:"";position:absolute;z-index:-1;inset:0 auto 0 50%;width:100vw;transform:translateX(-50%);background:linear-gradient(rgba(0,0,0,.48),rgba(0,0,0,.48)),var(--gf-band) center/cover,var(--gf-deep)}
