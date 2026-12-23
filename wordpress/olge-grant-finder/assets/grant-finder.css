@@ -5,6 +5,7 @@
 .gf [hidden]{display:none!important}
 .gf button,.gf .gf-btn,.gf-dialog button,.gf-dialog .gf-btn{text-transform:none;letter-spacing:normal}
 .gf h1,.gf h2,.gf h3,.gf-dialog h2,.gf-dialog h3{font-family:inherit;color:var(--gf-ink);margin:0;padding:0;line-height:1.3;font-weight:700;letter-spacing:-.01em}
+.gf h1{font-size:32px}
 .gf p,.gf ul,.gf-dialog p,.gf-dialog ul{margin:0;padding:0}
 .gf h2,.gf-dialog h2{font-size:22px}
 .gf a,.gf-dialog a{color:var(--gf-deep);text-underline-offset:3px}
@@ -159,7 +160,7 @@ body.gf-page{overflow-x:clip}
 	.gf-selects{display:none;grid-template-columns:minmax(0,1fr)}
 	.gf-selects.is-open{display:grid}
 	.gf-panel{padding:14px}
-	.gf-tabs{margin-inline:-14px;padding-inline:8px}
+	.gf h1{font-size:26px}
 	.gf-grid{grid-template-columns:minmax(0,1fr)}
 	.gf-dialog{padding:22px 16px}
 	.gf-card-lg{padding:18px}
